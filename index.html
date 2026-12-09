@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aimae's personal bird journal, with favorite Philippine birds, little discoveries and beginner birdwatching tips.">
+  <meta name="theme-color" content="#f8f6ee">
+  <title>Aimae Castillo · A little bird journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gloock&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home">Aimae<span aria-hidden="true">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#birds">Favorite birds</a>
+        <a href="#facts">Bird facts</a>
+        <a href="#tips">Tips</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A little bird journal</p>
+        <h1 id="hero-title">My world is a little more <em>feathered.</em></h1>
+        <p class="intro">Hi, I'm Aimae, a BSIT student and a bird lover. Come meet the birds that make nature so interesting to me.</p>
+        <a class="button" href="#birds">Meet my favorite birds <span aria-hidden="true">↗</span></a>
+        <p class="hero-note">A moment to slow down. A reason to look up.</p>
+      </div>
+      <figure class="hero-image">
+        <img src="images/philippine-eagle.jpg" width="641" height="1120" alt="A Philippine eagle with a shaggy crest and a large curved bill" fetchpriority="high">
+        <figcaption>Philippine eagle <span>Pithecophaga jefferyi</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="about wrap reveal" id="about" aria-labelledby="about-title">
+      <figure class="portrait">
+        <img src="images/profile.jpg" width="588" height="736" alt="Aimae smiling outdoors beside palm trees" loading="lazy">
+        <figcaption>Aimae Castillo · BSIT student</figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow">Behind the journal</p>
+        <h2 id="about-title">Hello, I'm Aimae.</h2>
+        <p>I love birds, and I made this little corner of the web to share that interest. Their colors, calls and different personalities give me so much to be curious about.</p>
+        <p>As an IT student, I get to bring that curiosity into something I can build. This website is my way of putting my love for birds on a page.</p>
+        <dl class="personal-notes">
+          <dt>How it started</dt>
+          <dd>[Add where my love for birds started and who introduced me to them.]</dd>
+          <dt>My favorite memory</dt>
+          <dd>[Add a real birdwatching place, the bird I saw and what made that moment special.]</dd>
+          <dt>A little more about me</dt>
+          <dd>[Add one personal detail, such as my favorite bird call or a place I hope to visit.]</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="birds" aria-labelledby="birds-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">Feathers worth noticing</p><h2 id="birds-title">My favorite birds</h2></div>
+          <p>Some are familiar neighbors. Others are forest treasures. Open a card for a little discovery.</p>
+        </div>
+        <div class="bird-grid">
+          <details class="bird-card reveal">
+            <summary>
+              <img src="images/philippine-eagle.jpg" width="641" height="1120" alt="Close view of a Philippine eagle's crest and blue-gray eye" loading="lazy">
+              <span class="card-copy"><span class="bird-name">Philippine eagle</span><span class="scientific">Pithecophaga jefferyi</span><span class="description">A powerful forest raptor with a wonderfully shaggy crest.</span><span class="more">A little discovery <span aria-hidden="true">+</span></span></span>
+            </summary>
+            <div class="bird-detail"><p>The Philippine eagle is our country's national bird. In the wild, it lives on Luzon, Samar, Leyte and Mindanao.</p><a href="https://www.philippineeaglefoundation.org/philippine-eagle">Read the Philippine Eagle Foundation's guide ↗</a></div>
+          </details>
+          <details class="bird-card reveal">
+            <summary>
+              <img src="images/tarictic-hornbill.jpg" width="896" height="1120" alt="A Visayan tarictic hornbill showing its long ridged bill" loading="lazy">
+              <span class="card-copy"><span class="bird-name">Tarictic hornbill</span><span class="scientific">Penelopides panini</span><span class="description">This Visayan forest bird has a bold bill and a busy, rattling call.</span><span class="more">A little discovery <span aria-hidden="true">+</span></span></span>
+            </summary>
+            <div class="bird-detail"><p>During nesting, the female stays inside a tree hollow with the entrance partly sealed. Her partner passes food through a small opening.</p><a href="https://philincon.org/about-us/hornbill/">Explore PhilinCon's hornbill conservation ↗</a></div>
+          </details>
+          <details class="bird-card reveal">
+            <summary>
+              <img src="images/eurasian-tree-sparrow.jpg" width="960" height="642" alt="A Eurasian tree sparrow with a brown crown and dark spot on its white cheek" loading="lazy">
+              <span class="card-copy"><span class="bird-name">Eurasian tree sparrow</span><span class="scientific">Passer montanus · maya</span><span class="description">A small, social bird that brings life to everyday spaces.</span><span class="more">A little discovery <span aria-hidden="true">+</span></span></span>
+            </summary>
+            <div class="bird-detail"><p>Look for the dark patch on its white cheek. Both males and females have that useful identification mark.</p><a href="https://www.allaboutbirds.org/guide/Eurasian_Tree_Sparrow/id">See Cornell Lab's identification guide ↗</a></div>
+          </details>
+          <details class="bird-card reveal">
+            <summary>
+              <img src="images/collared-kingfisher.jpg" width="960" height="768" alt="A blue-green collared kingfisher with a white collar and long dark bill" loading="lazy">
+              <span class="card-copy"><span class="bird-name">Collared kingfisher</span><span class="scientific">Todiramphus chloris</span><span class="description">A flash of blue-green with a bright white collar.</span><span class="more">A little discovery <span aria-hidden="true">+</span></span></span>
+            </summary>
+            <div class="bird-detail"><p>Its name comes from the white band around its neck. Kingfishers can eat prey such as crabs and insects as well as fish.</p><a href="https://ebird.org/species/colkin1">Explore the species on eBird ↗</a></div>
+          </details>
+          <details class="bird-card reveal">
+            <summary>
+              <img src="images/yellow-vented-bulbul.jpg" width="640" height="960" alt="A yellow-vented bulbul with a dark eye stripe, pale breast and yellow under its tail" loading="lazy">
+              <span class="card-copy"><span class="bird-name">Yellow-vented bulbul</span><span class="scientific">Pycnonotus goiavier</span><span class="description">A lively bird with a dark eye stripe and a little yellow surprise.</span><span class="more">A little discovery <span aria-hidden="true">+</span></span></span>
+            </summary>
+            <div class="bird-detail"><p>The yellow feathers beneath its tail give this bulbul its name. Its food includes fruits and small animals.</p><a href="https://www.nparks.gov.sg/nature/species-list/birds">Browse NParks' bird resources ↗</a></div>
+          </details>
+          <details class="bird-card reveal">
+            <summary>
+              <img src="images/zebra-dove.jpg" width="960" height="640" alt="A zebra dove with fine black and white bars across its neck and sides" loading="lazy">
+              <span class="card-copy"><span class="bird-name">Zebra dove</span><span class="scientific">Geopelia striata</span><span class="description">Soft cooing and delicate stripes on a gentle little dove.</span><span class="more">A little discovery <span aria-hidden="true">+</span></span></span>
+            </summary>
+            <div class="bird-detail"><p>Those fine bars explain the name “zebra.” Watch the ground for this small dove searching for seeds.</p><a href="https://ebird.org/species/zebdov">Explore the species on eBird ↗</a></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section-space" id="facts" aria-labelledby="facts-title">
+      <div class="section-heading reveal"><div><p class="eyebrow">Small discoveries</p><h2 id="facts-title">A few things I love learning</h2></div></div>
+      <div class="fact-grid">
+        <article class="fact reveal"><h3>Found only here</h3><p>The Philippine eagle is endemic to the Philippines. Its wild home is unique to our country.</p></article>
+        <article class="fact reveal"><h3>Forest gardeners</h3><p>Fruit-eating hornbills help spread seeds through their droppings, supporting forest growth.</p></article>
+        <article class="fact reveal"><h3>A tiny doorway</h3><p>Nesting hornbills partly seal a tree hollow, leaving a small opening for food deliveries.</p></article>
+        <article class="fact reveal"><h3>Look at the cheeks</h3><p>The tree sparrow's dark cheek patch is a handy clue when identifying this little bird.</p></article>
+        <article class="fact reveal"><h3>A name in the feathers</h3><p>The yellow-vented bulbul has yellow feathers below its tail. A small detail tells a story.</p></article>
+        <article class="fact reveal"><h3>Life at ground level</h3><p>Zebra doves often search on the ground for grass seeds and other small seeds.</p></article>
+      </div>
+      <details class="sources"><summary>Bird references and photo credits</summary>
+        <p>Species facts come from the Philippine Eagle Foundation, PhilinCon, Cornell Lab of Ornithology, the IUCN Hornbill Specialist Group and Singapore's National Parks Board.</p>
+        <p><a href="credits.md">View the sources, photographers and image licenses</a>. The photographs illustrate the species and are credited to their photographers.</p>
+      </details>
+    </section>
+
+    <section class="tips-section" id="tips" aria-labelledby="tips-title">
+      <div class="wrap tips-layout">
+        <div class="reveal"><p class="eyebrow">Start with a little curiosity</p><h2 id="tips-title">Let's go birdwatching.</h2><p>You can begin with the birds around you. A quiet spot and a little patience are a lovely start.</p></div>
+        <div class="tips-list">
+          <article class="reveal"><h3>Try an early morning</h3><p>Start around sunrise when many birds are active. Late afternoon can be rewarding, too.</p></article>
+          <article class="reveal"><h3>Pack light</h3><p>Bring water, a hat and a notebook. Binoculars help, but your eyes and ears are enough to begin.</p></article>
+          <article class="reveal"><h3>Listen, then look</h3><p>Pause, listen for a call and follow the sound with your eyes. Move slowly and keep your voice low.</p></article>
+          <article class="reveal"><h3>Give birds their space</h3><p>Watch from a distance, stay on paths and let birds approach on their own. Leave nests and eggs undisturbed.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="footer-top"><div><h2>Let's keep looking up.</h2><p>Have a bird story to share? I'd love to hear it.</p></div><a class="button secondary" href="mailto:castilloaimae13@gmail.com">Say hello ↗</a></div>
+    <div class="footer-bottom"><p>Made by Aimae Castillo, BSIT-[section]<br>[School name]</p><a href="https://github.com/meiiinggg-ctrl">GitHub ↗</a><a href="#home">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
